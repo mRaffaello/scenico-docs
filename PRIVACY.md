@@ -2,9 +2,9 @@
 
 **Scenico for iOS — last updated 28 July 2026**
 
-Scenico is made by Marco Raffaello. It is a personal, offline-first app: there is no
-account to create, no server of mine that your data passes through, and no analytics,
-advertising, or tracking of any kind.
+Scenico is made by an independent developer. It is a personal, offline-first app: there
+is no account to create, no server of mine that your data passes through, and no
+analytics, advertising, or tracking of any kind.
 
 ## Data I collect
 
@@ -74,4 +74,4 @@ Questions about privacy: **raffaello.marco@libero.it**
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-© 2026 Marco Raffaello
+© 2026 Scenico
